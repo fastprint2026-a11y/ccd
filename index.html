@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Crypto Scanner — ZAIN.NET</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Crypto Scanner — ZAIN.NET</h1>
+  </header>
+
+  <section>
+    <h2>Top 50 USDT by Volume</h2>
+    <table border="1" width="100%">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Coin</th>
+          <th>Harga</th>
+          <th>24h %</th>
+          <th>Detail</th>
+        </tr>
+      </thead>
+      <tbody id="top50">
+        <tr><td colspan="5">Memuat data...</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <button onclick="startScan(5)">Mulai Scan</button>
+    <button onclick="stopScan()">Stop</button>
+  </section>
+
+  <footer>
+    <p>CREATE BY ZAIN.NET • Edukasi, bukan saran finansial.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
